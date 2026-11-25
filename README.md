@@ -12,9 +12,9 @@
 
 <br>
 
-I've been coding since 2020, when I started out making small JavaScript games. Now I mostly build web apps for businesses, and lately I've been getting into fintech.
+I've been coding since 2020, when I started out, I was making small JavaScript games. Now I build web apps for businesses, and recently I've been getting into fintech.
 
-**Right now** I'm building Indimoe and working on connecting it to people's bank accounts.<br>
+**Right now** I'm building Indimoe. <br>
 **At work** I'm a developer at GNC Group, building internal tools for the team.<br>
 **At school** I'm in my first year of Computer Science at UCalgary.
 
