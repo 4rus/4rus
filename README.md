@@ -2,7 +2,7 @@
 
 # Hey, I'm Bhawani
 
-**CS student @ University of Calgary · Software Developer @ GNC Group · Founder of [Indimoe](https://www.indimoe.com)**
+**CS student @ University of Calgary · Founder of [Indimoe](https://www.indimoe.com)**
 
 [![Website](https://img.shields.io/badge/indimoe.com-1F3A5F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.indimoe.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhawani-singh-42a9083a7/)
